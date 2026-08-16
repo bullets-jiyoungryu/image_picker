@@ -41,7 +41,7 @@ fvm flutter build ios                  # iOS 빌드
 
 ### 패키지 이름 주의
 
-로컬 패키지 이름은 `flutter_image_picker_app`이다 (`pubspec.yaml`의 `name`). 디렉터리 이름은 `image_picker/`라 서로 다르니 헷갈리지 말 것. 내부 import는 `package:flutter_image_picker_app/...` 형태다.
+로컬 패키지 이름은 `flutter_image_picker_app`이다 (`pubspec.yaml`의 `name`). 디렉터리 이름과 GitHub 레포지터리 이름도 모두 `flutter_image_picker_app`으로 통일돼 있다. 내부 import는 `package:flutter_image_picker_app/...` 형태다.
 
 원래 이름이 `image_picker`였는데, pub은 패키지가 자기 자신에 의존하는 것을 금지하므로 `pub add image_picker`가 `Because image_picker depends on image_picker, version solving failed.`로 실패했다. 그래서 로컬 이름을 바꾼 것이다. **되돌리지 말 것.**
 
