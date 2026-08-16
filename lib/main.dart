@@ -52,6 +52,16 @@ class _MyHomePageState extends State<MyHomePage> {
     }
   }
 
+  void captureImage() async {
+    XFile? selectedImage = await imagePicker.pickImage(source: ImageSource.camera);
+    if (selectedImage != null) {
+      image = File(selectedImage.path);
+      setState(() {
+        image;
+      });
+    }
+  }
+
   void _incrementCounter() {
     setState(() {
       _counter++;
@@ -78,6 +88,9 @@ class _MyHomePageState extends State<MyHomePage> {
             ElevatedButton(
               onPressed: () {
                 chooseImage();
+              },
+              onLongPress: () {
+                captureImage();
               },
               child: Text('Choose/Capture'),
             ),
